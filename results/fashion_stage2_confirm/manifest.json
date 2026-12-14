@@ -1,0 +1,9 @@
+{
+  "data_identity": {
+    "dataset": "zalando-datasets/fashion_mnist",
+    "revision": "531be5e2ccc9dba0c201ad3ae567a4f3d16ecdd2",
+    "train_limit": null,
+    "val_limit": null,
+    "split_hash": "b19cefc64927a55f2ec21d4d2f1df0b09e8626fc0cc0eb10adf162d552b1387c"
+  }
+}

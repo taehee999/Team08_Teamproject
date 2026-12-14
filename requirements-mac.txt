@@ -1,0 +1,11 @@
+# Direct dependencies in the original Python 3.12.14 macOS arm64 environment.
+numpy==2.3.5
+torch==2.15.0
+scikit-learn==1.9.1
+scipy==1.18.1
+threadpoolctl==3.8.0
+matplotlib==3.11.2
+datasets==5.2.0
+huggingface-hub==1.33.0
+Pillow==13.0.0
+sentencepiece==0.2.1

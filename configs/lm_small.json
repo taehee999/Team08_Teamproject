@@ -1,0 +1,94 @@
+{
+  "training": {
+    "purpose": "Team 08 small language-model reproduction",
+    "model": {
+      "width": 128,
+      "layers": 4,
+      "heads": 4,
+      "context": 128
+    },
+    "steps": 5000,
+    "microbatch": 4,
+    "accumulation": 1,
+    "methods": [
+      {
+        "name": "adamw_b09",
+        "kind": "adamw",
+        "beta1": 0.9,
+        "beta2": 0.999
+      },
+      {
+        "name": "ademamix_b3_0999",
+        "kind": "ademamix",
+        "beta1": 0.9,
+        "beta2": 0.999,
+        "beta3": 0.999,
+        "alpha": 8.0
+      },
+      {
+        "name": "ademamix_b3_09999",
+        "kind": "ademamix",
+        "beta1": 0.9,
+        "beta2": 0.999,
+        "beta3": 0.9999,
+        "alpha": 8.0
+      }
+    ],
+    "seeds": [
+      40,
+      41,
+      42
+    ],
+    "weight_decay": 0.1,
+    "clip_norm": 1.0,
+    "warmup_steps": 200,
+    "lr_floor_ratio": 0.1,
+    "eval_every": 250,
+    "checkpoint_every": 250,
+    "eval_blocks": 64,
+    "loss_thresholds": [
+      7.0,
+      6.0,
+      5.0
+    ],
+    "target_patience": 3
+  },
+  "search_grid": {
+    "adamw_b09": [
+      0.0003,
+      0.001,
+      0.003,
+      0.01
+    ],
+    "ademamix_b3_0999": [
+      0.0001,
+      0.0003,
+      0.001,
+      0.003
+    ],
+    "ademamix_b3_09999": [
+      0.0001,
+      0.0003,
+      0.001,
+      0.003
+    ]
+  },
+  "confirmation_seeds": [
+    50,
+    51,
+    52,
+    53,
+    54
+  ],
+  "full_validation_steps": [
+    5000,
+    10000,
+    20000
+  ],
+  "extend_at_floor": false,
+  "reported_peak_rates": {
+    "adamw_b09": 0.003,
+    "ademamix_b3_0999": 0.001,
+    "ademamix_b3_09999": 0.001
+  }
+}

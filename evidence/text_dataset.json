@@ -1,0 +1,40 @@
+{
+  "dataset": "togethercomputer/RedPajama-Data-V2",
+  "revision": "aa033f6b6480c445557e9118283993403f069f6a",
+  "source_files_sha256": {
+    "sample/documents/2023-06/0000/en_head.json.gz": "bc742de614bc508778a42a3d1d2f3cb71e558af88114a0c3fb9a67c6356e5ca7",
+    "sample/documents/2023-06/0000/en_middle.json.gz": "10b0e265965d3f12098ccb20d220802d8f119b3498dd61f1c5007c624293373a"
+  },
+  "token_counts": {
+    "train": 8000000,
+    "val": 100000,
+    "test": 100000
+  },
+  "vocab_size": 8192,
+  "tokenizer": "SentencePiece BPE trained on training documents only",
+  "sentencepiece_version": "0.2.1",
+  "exact_duplicates_removed": 0,
+  "split_rule": "SHA256(normalized full text) mod 100: val 0-1, test 2-3, train 4-99",
+  "available_documents": {
+    "train": 60800,
+    "val": 1327,
+    "test": 1280
+  },
+  "used_documents": {
+    "train": 5639,
+    "val": 102,
+    "test": 98
+  },
+  "dtype": "uint16",
+  "official_paper_replication": false,
+  "document_order": "Full-document SHA256 ascending, then token cap; deterministic mixing across source files",
+  "limitations": "English public sample with token cap; exact duplicates removed, near duplicates not assessed; tokenizer/model/budget differ from original paper.",
+  "artifacts_sha256": {
+    "train.bin": "14caa6657ad99d7267413d7aa8da967ae7d52d6347ae61931e3f54d5f1842ec2",
+    "document_hashes.json": "d4df532a97f7c696f6f5cbb96d87d5784456012b38efdf2607c99838457767f2",
+    "tokenizer.model": "d66be7dbd8254500fe41491bbd062f12f97573eaccecc03ec71cf4a032cf3044",
+    "tokenizer.vocab": "2731b3dd719a6cbc0f3fc154f614217fcb2d339a015133f6fd329a24eeac6125",
+    "test.bin": "477d73071d18b9138d3558eed2ce532696379ca7c79af885c9dd5a4e4911e74f",
+    "val.bin": "caaff05938b6a01d9dbfcfc1ae825b33fde675f73baecec6ccf9536c3084e583"
+  }
+}

@@ -1,0 +1,11 @@
+# Compatible ranges for optional retraining on Python 3.12.
+numpy>=2,<3
+torch>=2.5,<3
+scikit-learn>=1.5,<2
+scipy>=1.13,<2
+threadpoolctl>=3.5,<4
+matplotlib>=3.9,<4
+datasets>=3,<6
+huggingface-hub>=0.27,<2
+Pillow>=10,<14
+sentencepiece==0.2.1

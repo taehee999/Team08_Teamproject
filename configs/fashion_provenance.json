@@ -1,0 +1,82 @@
+{
+  "config": {
+    "dataset_parent": "results/fashion_stage2_confirm",
+    "steps": 2000,
+    "batch_size": 128,
+    "eval_every": 100,
+    "checkpoint_every": 500,
+    "learning_rates": [
+      0.001,
+      0.0003
+    ],
+    "primary_lr": 0.001,
+    "weight_decay": 0.01,
+    "seeds": [
+      60,
+      61,
+      62,
+      63,
+      64
+    ],
+    "methods": [
+      {
+        "name": "adamw",
+        "kind": "adamw",
+        "beta1": 0.9,
+        "beta2": 0.999
+      },
+      {
+        "name": "mix999",
+        "kind": "ademamix",
+        "beta1": 0.9,
+        "beta2": 0.999,
+        "beta3": 0.999,
+        "alpha": 8,
+        "mix_warmup_steps": 500
+      },
+      {
+        "name": "mix9999",
+        "kind": "ademamix",
+        "beta1": 0.9,
+        "beta2": 0.999,
+        "beta3": 0.9999,
+        "alpha": 8,
+        "mix_warmup_steps": 500
+      }
+    ],
+    "target_ce": 0.5,
+    "target_patience": 3,
+    "primary_endpoint": "paired difference in final full validation CE (mix9999 minus mix999) at primary_lr",
+    "secondary": [
+      "first sustained target update",
+      "final validation accuracy",
+      "consecutive validation CE increases above 20 percent",
+      "comparison with AdamW",
+      "repeat contrasts at the second learning rate"
+    ]
+  },
+  "data_identity": {
+    "dataset": "zalando-datasets/fashion_mnist",
+    "revision": "531be5e2ccc9dba0c201ad3ae567a4f3d16ecdd2",
+    "train_limit": null,
+    "val_limit": null,
+    "split_hash": "b19cefc64927a55f2ec21d4d2f1df0b09e8626fc0cc0eb10adf162d552b1387c"
+  },
+  "provenance": {
+    "kind": "cached_arrow",
+    "sha256": "e5baf1cbe502dcb882f912b507caab7d5c6cc618b06c6c6bceb469cfd91d70b6"
+  },
+  "source_sha256": {
+    "experiments/14_fashion_adamw_ademamix/run.py": "51f6ad882cdfaac4e1a1a24f93dba29244daef227ad17aaa9d6ac81fffaa94c1",
+    "experiments/14_fashion_adamw_ademamix/config.json": "3d9d68a15743d74723f3e9f01ee7ed820cf60a8377d3888919431d72a87c82df",
+    "src/torch_backend.py": "26494c730cb775ef24dab0465719741ecd8ef5ac9060a8a73c7ab82ca8c75384",
+    "src/language_model.py": "0c748e3b38deb03b0eca5f2c630098d4636d65f3f9006bf2f2a2be156218b385",
+    "src/experiment.py": "0b5fa7c3036a2c662c54b8ffeea5d1660150a36a52a18943fe8d075d760638d6",
+    "src/shift_experiment.py": "82e28dbe349dff7b1ccc2393d0c524051fc873622e2ae2dced31a9f6fba179e3",
+    "src/vendor/ademamix/ademamix.py": "a1b28f753be5c0618fc3f7ebcbc01cbe3784d92ec93ace4539c93d55e10d1552"
+  },
+  "torch_version": "2.15.0",
+  "device": "mps",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "test_evaluated": false
+}

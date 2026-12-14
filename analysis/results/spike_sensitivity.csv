@@ -1,0 +1,28 @@
+study,method,seed,lr_or_peak,increase_gt_pct,count
+lm_5.29m,AdamW,40,0.001,10,0
+lm_5.29m,AdamW,40,0.001,20,0
+lm_5.29m,AdamW,40,0.001,30,0
+lm_5.29m,AdamW,41,0.001,10,0
+lm_5.29m,AdamW,41,0.001,20,0
+lm_5.29m,AdamW,41,0.001,30,0
+lm_5.29m,AdamW,42,0.001,10,0
+lm_5.29m,AdamW,42,0.001,20,0
+lm_5.29m,AdamW,42,0.001,30,0
+lm_5.29m,AdEMAMix .999,40,0.0003,10,0
+lm_5.29m,AdEMAMix .999,40,0.0003,20,0
+lm_5.29m,AdEMAMix .999,40,0.0003,30,0
+lm_5.29m,AdEMAMix .999,41,0.0003,10,0
+lm_5.29m,AdEMAMix .999,41,0.0003,20,0
+lm_5.29m,AdEMAMix .999,41,0.0003,30,0
+lm_5.29m,AdEMAMix .999,42,0.0003,10,0
+lm_5.29m,AdEMAMix .999,42,0.0003,20,0
+lm_5.29m,AdEMAMix .999,42,0.0003,30,0
+lm_5.29m,AdEMAMix .9999,40,0.0003,10,13
+lm_5.29m,AdEMAMix .9999,40,0.0003,20,11
+lm_5.29m,AdEMAMix .9999,40,0.0003,30,10
+lm_5.29m,AdEMAMix .9999,41,0.0003,10,0
+lm_5.29m,AdEMAMix .9999,41,0.0003,20,0
+lm_5.29m,AdEMAMix .9999,41,0.0003,30,0
+lm_5.29m,AdEMAMix .9999,42,0.0003,10,2
+lm_5.29m,AdEMAMix .9999,42,0.0003,20,2
+lm_5.29m,AdEMAMix .9999,42,0.0003,30,0

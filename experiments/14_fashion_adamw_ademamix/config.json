@@ -1,0 +1,20 @@
+{
+  "dataset_parent": "results/fashion_stage2_confirm",
+  "steps": 2000,
+  "batch_size": 128,
+  "eval_every": 100,
+  "checkpoint_every": 500,
+  "learning_rates": [0.001, 0.0003],
+  "primary_lr": 0.001,
+  "weight_decay": 0.01,
+  "seeds": [60, 61, 62, 63, 64],
+  "methods": [
+    {"name": "adamw", "kind": "adamw", "beta1": 0.9, "beta2": 0.999},
+    {"name": "mix999", "kind": "ademamix", "beta1": 0.9, "beta2": 0.999, "beta3": 0.999, "alpha": 8, "mix_warmup_steps": 500},
+    {"name": "mix9999", "kind": "ademamix", "beta1": 0.9, "beta2": 0.999, "beta3": 0.9999, "alpha": 8, "mix_warmup_steps": 500}
+  ],
+  "target_ce": 0.5,
+  "target_patience": 3,
+  "primary_endpoint": "paired difference in final full validation CE (mix9999 minus mix999) at primary_lr",
+  "secondary": ["first sustained target update", "final validation accuracy", "consecutive validation CE increases above 20 percent", "comparison with AdamW", "repeat contrasts at the second learning rate"]
+}

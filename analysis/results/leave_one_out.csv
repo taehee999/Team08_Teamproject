@@ -1,0 +1,4 @@
+study,step,omitted_seed,n_remaining,mean_long_minus_short
+lm_5.29m,50000,40,2,0.9396772560175797
+lm_5.29m,50000,41,2,1.668870821499794
+lm_5.29m,50000,42,2,1.6295068924924623

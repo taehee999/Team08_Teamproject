@@ -1,0 +1,61 @@
+study,method,target,n,reached,mean_updates_if_reached
+fashion_lr0.0003,AdEMAMix .999,0.4,5,5,1200
+fashion_lr0.0003,AdEMAMix .999,0.45,5,5,780
+fashion_lr0.0003,AdEMAMix .999,0.5,5,5,560
+fashion_lr0.0003,AdEMAMix .999,0.55,5,5,420
+fashion_lr0.0003,AdEMAMix .999,0.6,5,5,360
+fashion_lr0.0003,AdEMAMix .9999,0.4,5,0,
+fashion_lr0.0003,AdEMAMix .9999,0.45,5,2,1550
+fashion_lr0.0003,AdEMAMix .9999,0.5,5,5,1100
+fashion_lr0.0003,AdEMAMix .9999,0.55,5,5,820
+fashion_lr0.0003,AdEMAMix .9999,0.6,5,5,540
+fashion_lr0.0003,AdamW,0.4,5,5,1480
+fashion_lr0.0003,AdamW,0.45,5,5,900
+fashion_lr0.0003,AdamW,0.5,5,5,640
+fashion_lr0.0003,AdamW,0.55,5,5,480
+fashion_lr0.0003,AdamW,0.6,5,5,340
+fashion_lr0.001,AdEMAMix .999,0.4,5,5,640
+fashion_lr0.001,AdEMAMix .999,0.45,5,5,380
+fashion_lr0.001,AdEMAMix .999,0.5,5,5,260
+fashion_lr0.001,AdEMAMix .999,0.55,5,5,180
+fashion_lr0.001,AdEMAMix .999,0.6,5,5,160
+fashion_lr0.001,AdEMAMix .9999,0.4,5,3,1400
+fashion_lr0.001,AdEMAMix .9999,0.45,5,5,860
+fashion_lr0.001,AdEMAMix .9999,0.5,5,5,400
+fashion_lr0.001,AdEMAMix .9999,0.55,5,5,280
+fashion_lr0.001,AdEMAMix .9999,0.6,5,5,160
+fashion_lr0.001,AdamW,0.4,5,5,720
+fashion_lr0.001,AdamW,0.45,5,5,440
+fashion_lr0.001,AdamW,0.5,5,5,320
+fashion_lr0.001,AdamW,0.55,5,5,240
+fashion_lr0.001,AdamW,0.6,5,5,180
+lm_1.86m,AdEMAMix .999,4.8,5,5,14350
+lm_1.86m,AdEMAMix .999,5.0,5,5,9650
+lm_1.86m,AdEMAMix .999,5.3,5,5,5500
+lm_1.86m,AdEMAMix .999,6.0,5,5,1850
+lm_1.86m,AdEMAMix .999,7.0,5,5,600
+lm_1.86m,AdEMAMix .9999,4.8,5,5,12450
+lm_1.86m,AdEMAMix .9999,5.0,5,5,8250
+lm_1.86m,AdEMAMix .9999,5.3,5,5,4500
+lm_1.86m,AdEMAMix .9999,6.0,5,5,1700
+lm_1.86m,AdEMAMix .9999,7.0,5,5,600
+lm_1.86m,AdamW,4.8,5,5,16250
+lm_1.86m,AdamW,5.0,5,5,12450
+lm_1.86m,AdamW,5.3,5,5,8100
+lm_1.86m,AdamW,6.0,5,5,3050
+lm_1.86m,AdamW,7.0,5,5,700
+lm_5.29m,AdEMAMix .999,4.8,3,3,10500
+lm_5.29m,AdEMAMix .999,5.0,3,3,6083.333333333333
+lm_5.29m,AdEMAMix .999,5.3,3,3,3583.3333333333335
+lm_5.29m,AdEMAMix .999,6.0,3,3,1500
+lm_5.29m,AdEMAMix .999,7.0,3,3,750
+lm_5.29m,AdEMAMix .9999,4.8,3,0,
+lm_5.29m,AdEMAMix .9999,5.0,3,0,
+lm_5.29m,AdEMAMix .9999,5.3,3,3,29916.666666666668
+lm_5.29m,AdEMAMix .9999,6.0,3,3,2500
+lm_5.29m,AdEMAMix .9999,7.0,3,3,750
+lm_5.29m,AdamW,4.8,3,3,26333.333333333332
+lm_5.29m,AdamW,5.0,3,3,15000
+lm_5.29m,AdamW,5.3,3,3,5666.666666666667
+lm_5.29m,AdamW,6.0,3,3,1916.6666666666667
+lm_5.29m,AdamW,7.0,3,3,666.6666666666666

@@ -1,0 +1,11 @@
+{
+  "repository": "https://github.com/apple-aiml-research/ml-ademamix",
+  "commit": "eb517ed3bbc09227e5d062b682723543f6c71f1a",
+  "upstream_code_blob": "e7d3aa37fbb4a26222478ede3ffbbb1160081865",
+  "note": "Official implementation vendored with license; text retained, final newline normalized. No optimizer logic changed.",
+  "sha256": {
+    "ademamix.py": "a1b28f753be5c0618fc3f7ebcbc01cbe3784d92ec93ace4539c93d55e10d1552",
+    "LICENSE": "7aba2104e3a617e30eb96a2ad2f96d33ad9bb4518923abb95e05191b879b280c",
+    "ACKNOWLEDGEMENTS": "a91f9d5d4e2b16679e1bdec14cecd8fccfec0140f958e2573b3bda8cf0003038"
+  }
+}

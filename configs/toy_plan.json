@@ -1,0 +1,39 @@
+{
+  "config": {
+    "steps": 3000,
+    "shift_step": 1500,
+    "seeds": [
+      60,
+      61,
+      62,
+      63,
+      64
+    ],
+    "noise_sd": 0.1,
+    "init_jitter": 0.02,
+    "learning_rates": [
+      0.001,
+      0.003,
+      0.01,
+      0.03
+    ],
+    "clip_norm": 10.0,
+    "alpha": 8.0,
+    "mix_warmup": 300,
+    "dtype": "float64",
+    "device": "cpu",
+    "function": "Rosenbrock",
+    "start": [
+      -3.0,
+      5.0
+    ],
+    "shift": [
+      -2.0,
+      1.0
+    ],
+    "selection": "Lowest final clean objective in deterministic zero-noise search per method",
+    "note": "Mechanistic illustration, not a language-model benchmark; LR is tuned on stationary objective only"
+  },
+  "controller_sha256": "e0287673f597478787ff58da58a5dd6f23be91a310d99ba50ab0972066882d15",
+  "official_optimizer_sha256": "a1b28f753be5c0618fc3f7ebcbc01cbe3784d92ec93ace4539c93d55e10d1552"
+}
